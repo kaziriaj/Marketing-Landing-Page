@@ -1,0 +1,329 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+:root {
+  --primary-color: #fff;
+  --secondary-color: #202939;
+  --acent-color: #ed1c24;
+
+  /* textcolor */
+
+  --text-color: #000;
+  --sub-text-color: rgb(49, 46, 46);
+  --font-family: "Bebas Neue", sans-serif;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  margin: 0px 40px 0px 40px;
+}
+.nav-links {
+  padding-left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 10px;
+  padding-bottom: 10px;
+  padding-right: 5px;
+  border-radius: 10px;
+  box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.2);
+  margin-top: 5px;
+}
+.menu-left,
+.menu-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 10px;
+}
+.menu-left a,
+.menu-right a {
+  padding-left: 15px;
+  text-decoration: none;
+  color: var(--text-color);
+  font-family: var(--font-family);
+  font-size: 20px;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 320px;
+  margin: 10px 0px 10px 0px;
+}
+.hero-left {
+  width: 50%;
+  font-size: 30px;
+}
+.hero-right {
+  width: 50%;
+  font-size: 30px;
+}
+.hero-img {
+  background-image: url("./images/article_hero_banner.jpg") !important;
+  width: 100%;
+  height: 320px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.recharge-form input {
+  border-radius: 11px;
+  height: 40px;
+  border: 1px solid;
+  width: 290px;
+  font-size: 20px;
+  padding-left: 20px;
+  margin-top: 5px;
+}
+.recharge-form button {
+  padding: 10px;
+  border-radius: 20px;
+  background-color: var(--acent-color);
+  background: linear-gradient(
+    to right,
+    rgb(218, 97, 97) 50%,
+    rgb(204, 56, 56) 50%
+  );
+  border: none;
+  width: 84%;
+  font-size: 20px;
+  font-weight: 800;
+  margin-top: 10px;
+  font-family: "Poppins";
+  background-size: 200% 100%;
+  background-position: right bottom;
+  transition: all 0.5s ease-out;
+  margin-bottom: 5px;
+}
+.recharge-form button:hover {
+  background-position: left bottom;
+}
+.icon {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.icon-box {
+  text-align: center;
+  padding: 20px;
+  width: 100px;
+  height: 70px;
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  margin-right: 15px;
+}
+
+.icon-box:hover {
+  box-shadow: inset 100px 0 0 0 #54b3d6;
+  color: chocolate;
+  transition: color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  border-radius: 10px;
+  box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.2);
+}
+.offerbox {
+  width: 100%;
+  height: 260px;
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.offerbox,
+h2 {
+  padding-bottom: 30px;
+  font-size: 20px;
+}
+.offerboxelement:hover {
+  border: 1px solid #ed1c24;
+}
+.offerboxelement {
+  width: 300px;
+  padding: 15px;
+  border: 2px solid #eeeffc;
+  border-radius: 10px;
+  box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.2);
+  margin: 0px 2px 0px 02px;
+}
+.offerboxelement img {
+  width: 100%;
+}
+.offercard-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.offercard-footer button {
+  background-color: #eeeffc;
+  border: 1px solid #ed1c24;
+  padding: 10px;
+  border-radius: 20px;
+  color: #ed1c24;
+  font-weight: bold;
+}
+.apps {
+  width: 100%;
+  height: 420px;
+  margin: 60px 0px 30px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.appsText {
+  width: 60%;
+}
+.appsText h1 {
+  font-size: 55px;
+  margin-bottom: 30px;
+}
+.appsText p {
+  color: darkgray;
+}
+
+.appsImg {
+  width: 40%;
+}
+.appsImg img {
+  width: 100%;
+  height: 420px;
+}
+footer {
+  background-color: #eeeffc;
+  width: 100%;
+  padding: 20px 0px 20px 0px;
+}
+.myfooter {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 15px 0px 0px;
+}
+.contact {
+  width: 40%;
+}
+.links {
+  width: 20%;
+}
+.links,
+li,
+a {
+  text-decoration: none;
+  list-style: none;
+  color: #000;
+}
+
+.links a:hover {
+  text-decoration: none;
+  list-style: none;
+  color: var(--acent-color);
+}
+
+.socialIcon {
+  width: 20%;
+}
+.socialIcon li {
+  display: inline;
+}
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.infolink {
+}
+
+.infolink li {
+  list-style: none;
+  display: inline;
+  padding-left: 10px;
+}
+
+.infolink a:hover {
+  color: var(--acent-color);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    display: none;
+  }
+
+  .menu-left,
+  .menu-right {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .hero-img {
+    display: none;
+  }
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .apps {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .appsText,
+  .appsImg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .appsImg img {
+    height: auto;
+  }
+  .icon-box {
+    height: auto;
+  }
+  .offerbox {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .offerboxelement {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .myfooter {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact,
+  .links,
+  .socialIcon {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+}
